@@ -1,0 +1,25 @@
+{
+  "name": "clay-memory-rag",
+  "version": "1.0.0",
+  "description": "Supabase-powered RAG memory system for Clay",
+  "main": "dist/memory.js",
+  "bin": {
+    "clay-memory": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "search": "ts-node src/cli.ts search",
+    "ingest": "ts-node src/cli.ts ingest",
+    "setup": "ts-node src/setup.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "openai": "^4.28.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
